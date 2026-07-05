@@ -1,0 +1,4 @@
+Sum of first n natural numbers.
+Reverse a string recursively.
+Check whether a string is a palindrome using recursion.
+Calculate the nth Fibonacci number recursively.
