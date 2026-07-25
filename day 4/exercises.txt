@@ -1,0 +1,20 @@
+Easy
+  Create a text file containing five technology names and print them one by one.
+  Copy the contents of one text file into another.
+  Count the number of lines in a text file.
+
+Medium
+  Ask the user for three employee names and save them to employees.json as a list.
+  Read employees.json and print each employee's name.
+  Ask the user for two numbers and divide them, handling invalid input and division by zero with try-except
+
+Challenge (Recommended)
+
+  Create a simple Student Management System:
+
+    Ask the user to add student names and marks.
+    Store the data in a JSON file.
+    Read the file and display all students.
+    Handle missing files and invalid JSON gracefully.
+
+This project combines all three topics—file handling, JSON, and exception handling—and is excellent practice before moving on to object-oriented programming.
